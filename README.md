@@ -1,9 +1,3 @@
-אין בעיה בכלל, בוא נסגור את זה בצורה הכי נקייה שיש.
-
-הנה כל התוכן של קובץ ה-`README.md` מתחילתו ועד סופו, בדיוק כפי שהוא צריך להיכתב בתוך הקובץ עצמו (ללא תיבות קוד עוטפות מסביב, כדי שלא יהיה לך שום בלבול בהעתקה).
-
-פשוט תעתיק את כל הטקסט מכאן למטה, תמחק את מה שיש לך כרגע בקובץ `README.md` ב-PyCharm, ותדביק את זה פנימה:
-
 # Premier League ETL Pipeline (Multi-Source Integration)
 
 A robust, enterprise-grade Data Integration Pipeline that ingests Premier League data for the 2024 season from two distinct API endpoints: **API-Sports** and **API-Football**. The pipeline unifies structural anomalies, enforces a standardized schema, performs strict data-quality auditing, and isolates target datasets into analytical deliverables.
